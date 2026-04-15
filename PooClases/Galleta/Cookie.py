@@ -14,3 +14,11 @@ class Cookie:
 
     def ComerGalleta(self,nombre,comida):
         print(f"¿La Galleta de nombre {nombre}  y de sabor {self.Sabor} ha sido comida? {comida}")
+
+    def GalletaPar(self,cantidadmigas:int):
+        contador:int=0
+        migasactuales:int=cantidadmigas%2
+        if(migasactuales==0):
+            print("Sup es par")
+        else:
+            print("Sup es impar")
